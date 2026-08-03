@@ -1534,9 +1534,9 @@ For more information, see https://radix-ui.com/primitives/docs/components/${t.do
                     asChild: !0,
                     children: (0, p.jsx)(m.default, {
                         href: "/",
-                        "aria-label": "Poetic home",
+                        "aria-label": "supapaint home",
                         children: (0, p.jsx)(tE.default, {
-                            className: "h-[21.54px] w-[98.42px] text-black"
+                            className: "h-[26px] w-[107.28px] text-black"
                         })
                     })
                 }), (0, p.jsx)(tf, {
@@ -1566,7 +1566,7 @@ For more information, see https://radix-ui.com/primitives/docs/components/${t.do
                 children: [(0, p.jsx)(tf, {
                     asChild: !0,
                     children: (0, p.jsx)("a", {
-                        href: "mailto:hello@poetic.com",
+                        href: "mailto:hello@supapaint.com",
                         className: "menu-row flex items-center justify-center rounded-full bg-black p-4 text-body capitalize text-cream transition-opacity duration-200 ease-out hover:opacity-80",
                         style: tx(tw.length + 1),
                         children: "Work With Us"

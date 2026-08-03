@@ -867,18 +867,12 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
         let {
             generation: e,
             revealKey: n
-        } = (0, r.useBurn)(), s = (0, a.useReducedMotion)(), l = (0, i.useAnimationControls)(), o = (0, t.useRef)(e), d = (0, t.useRef)(n), c = (0, t.useRef)(s || n > 0 ? "visible" : "hidden").current;
+        } = (0, r.useBurn)(), s = (0, a.useReducedMotion)(), l = (0, i.useAnimationControls)(), o = (0, t.useRef)(e), d = (0, t.useRef)(n), c = (0, t.useRef)("visible").current;
+        // Der Hero hing an revealKey > 0 aus der Intro-Sequenz. Die laeuft in diesem
+        // Snapshot nicht durch, wodurch die Inhalte dauerhaft auf opacity:0 blieben.
+        // Startzustand ist deshalb "visible".
         return (0, t.useEffect)(() => {
-            if (s) return void l.set("visible");
-            if (e !== o.current) {
-                o.current = e, l.set("hidden");
-                return
-            }
-            if (n !== d.current) {
-                d.current = n, l.set("hidden"), l.start("visible");
-                return
-            }
-            l.set(n > 0 ? "visible" : "hidden")
+            l.set("visible")
         }, [e, n, s, l]), {
             controls: l,
             initial: c
@@ -902,18 +896,15 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
             children: [(0, t.jsx)(i.motion.h1, {
                 variants: a.introItem,
                 className: "max-w-[1205px] text-display text-black max-xl:text-[60px] max-md:text-[40px]",
-                children: "Turn your business into software. AI that learns your rules and follows them every time."
+                children: "What you see is what you paint. The first WYSIWYP software that turns your photo into a painting — made by you."
             }), (0, t.jsxs)(i.motion.div, {
                 variants: a.introItem,
                 className: "flex flex-col gap-[30px]",
                 children: [(0, t.jsx)("div", {
                     className: "flex w-[738px] items-center justify-between text-[22px] font-semibold leading-none text-black max-xl:w-full max-md:text-[20px] max-sm:flex-col max-sm:items-start max-sm:gap-4 max-sm:text-[18px]",
-                    children: (0, t.jsxs)("p", {
+                    children: (0, t.jsx)("p", {
                         className: "w-[490px] tracking-[-0.44px] max-md:w-[440px] max-md:tracking-[-0.4px] max-sm:w-full max-sm:tracking-[-0.36px]",
-                        children: [(0, t.jsx)("span", {
-                            className: "uppercase",
-                            children: "Poetic"
-                        }), " handles end-to-end processes, expanding the breadth and depth of what you can automate."]
+                        children: "From pixel to pigment — manage your entire circular creative workflow."
                     })
                 }), (0, t.jsx)("div", {
                     className: "h-px w-full bg-black"
@@ -984,7 +975,7 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
             },
             innerAlt: "Curved building architecture",
             heading: "500,000",
-            caption: "Disputes handled through Poetic-supported workflows",
+            caption: "Disputes handled through supapaint-supported workflows",
             logo: {
                 src: e.i(47388).default,
                 width: 234,
@@ -1153,7 +1144,7 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
         },
         o = [{
             brand: "AIG",
-            quote: "“Markie and the Poetic team have the potential to redefine how companies manage complex workflows. Using sophisticated technology and process reengineering, they have achieved 99%+ quality outcomes on multi-hour processes - delivering real enterprise value.”",
+            quote: "“Markie and the supapaint team have the potential to redefine how companies manage complex workflows. Using sophisticated technology and process reengineering, they have achieved 99%+ quality outcomes on multi-hour processes - delivering real enterprise value.”",
             name: "Peter Zaffino",
             company: "Executive Chairman, AIG",
             avatar: {
@@ -1166,7 +1157,7 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
             }
         }, {
             brand: "SOFI",
-            quote: "“In just weeks, Poetic was able to execute many of our fraud processes end-to-end, all while improving quality metrics and the member experience, which is our top priority. With auto-decisioning, members get access restored right away, instead of days. As we've scaled across the business, we've seen consistent adherence to our high standards, even in our most complex processes.”",
+            quote: "“In just weeks, supapaint was able to execute many of our fraud processes end-to-end, all while improving quality metrics and the member experience, which is our top priority. With auto-decisioning, members get access restored right away, instead of days. As we've scaled across the business, we've seen consistent adherence to our high standards, even in our most complex processes.”",
             name: "Anthony Noto",
             company: "Chief Executive Officer, SoFi",
             avatar: {
@@ -1179,7 +1170,7 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
             }
         }, {
             brand: "CHIME",
-            quote: "Poetic equips investigators with streamlined workflows and investigative support tools — while agents remain responsible for all dispute decisions. More than 500,000 disputes have been handled using Poetic-supported workflows, contributing to faster and more consistent member experiences.”",
+            quote: "supapaint equips investigators with streamlined workflows and investigative support tools — while agents remain responsible for all dispute decisions. More than 500,000 disputes have been handled using supapaint-supported workflows, contributing to faster and more consistent member experiences.”",
             name: "Janelle Sallenave",
             company: "Chief Operations Officer, Chime",
             avatar: {
@@ -1221,7 +1212,7 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
             return () => clearInterval(e)
         }, [u, f, g]), (0, t.jsx)("section", {
             ref: h,
-            "aria-label": "How companies use Poetic",
+            "aria-label": "How companies use supapaint",
             onFocusCapture: () => m(!0),
             onBlurCapture: e => {
                 e.currentTarget.contains(e.relatedTarget) || m(!1)
@@ -1236,7 +1227,7 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
                     as: "p",
                     color: "#ffffff",
                     className: "absolute left-[15px] top-[74px] w-[146px] text-[23px] font-semibold leading-[0.95] tracking-[-0.92px] max-xl:static max-xl:mt-2 max-xl:w-auto max-xl:text-[18px]",
-                    text: "How companies use Poetic"
+                    text: "How companies use supapaint"
                 }), (0, t.jsx)("div", {
                     className: "absolute right-[3px] top-[5px] max-xl:hidden",
                     children: (0, t.jsx)(i.default, {
@@ -1379,30 +1370,14 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
                 document.removeEventListener("keydown", t), e?.focus()
             }
         }, [c]), (0, t.jsxs)(t.Fragment, {
-            children: [(0, t.jsxs)("button", {
-                type: "button",
-                onClick: () => u(!0),
-                "aria-label": o ? `Play video: ${o}` : "Play video",
-                className: (0, r.cn)("group relative block w-full cursor-pointer overflow-hidden", d),
-                children: [(0, t.jsx)("video", {
-                    ref: h,
-                    src: e,
-                    poster: l,
+            children: [(0, t.jsxs)("div", {
+                "aria-label": o || void 0,
+                className: (0, r.cn)("group relative block w-full overflow-hidden", d),
+                children: [(0, t.jsx)("img", {
+                    src: l,
+                    alt: "",
                     "aria-hidden": !0,
-                    autoPlay: !0,
-                    muted: !0,
-                    loop: !0,
-                    playsInline: !0,
-                    preload: "auto",
                     className: "absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                }), (0, t.jsx)("span", {
-                    className: "absolute inset-0 flex items-center justify-center bg-black/0 transition-colors duration-300 group-hover:bg-black/20",
-                    children: (0, t.jsx)("span", {
-                        className: "flex h-[64px] w-[64px] items-center justify-center rounded-full bg-white/90 opacity-0 transition-opacity duration-300 group-hover:opacity-100",
-                        children: (0, t.jsx)("span", {
-                            className: "ml-[4px] h-0 w-0 border-y-[10px] border-l-[16px] border-y-transparent border-l-black"
-                        })
-                    })
                 })]
             }), p && c && (0, a.createPortal)((0, t.jsx)("div", {
                 ref: m,
