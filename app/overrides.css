@@ -1,0 +1,41 @@
+/* Korrekturen, die nur fuer das Next-Projekt gelten.
+   Getrennt von globals.css, weil die aus dem Snapshot erzeugt wird und bei
+   einer Neugenerierung ueberschrieben wuerde. */
+
+/* Das Intro-Overlay (fixed inset-0 z-[104] bg-black) wurde im Original per JS
+   weggenommen: die Klasse animate-intro-cover-wipe wurde zur Laufzeit gesetzt.
+   Ohne die kompilierten Chunks passiert das nicht mehr und der schwarze Layer
+   bleibt stehen. Der Ausgang laeuft deshalb hier in reinem CSS.
+
+   Uebernommen aus der Original-CSS:
+     @keyframes intro-cover-wipe { 0% { translate(0) } to { translate(100%) } }
+     .animate-intro-cover-wipe  { .72s cubic-bezier(.7,0,.3,1) both }
+
+   Zeitrechnung: intro-logo und intro-bar starten nach 0.5s und laufen 1s, sind
+   also bei 1.5s durch. Danach zieht der Layer in 0.72s nach rechts weg --
+   zusammen 2.22s, der Haltepunkt liegt bei 1.5/2.22 = 67.6%. */
+@keyframes intro-outro {
+  0%,
+  67.6% {
+    transform: translateX(0);
+    visibility: visible;
+    animation-timing-function: cubic-bezier(0.7, 0, 0.3, 1);
+  }
+  100% {
+    transform: translateX(100%);
+    visibility: hidden;
+  }
+}
+
+.animate-intro-outro {
+  pointer-events: none;
+  will-change: transform;
+  animation: 2.22s linear both intro-outro;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-intro-outro {
+    animation: none;
+    visibility: hidden;
+  }
+}
