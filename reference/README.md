@@ -1,29 +1,37 @@
 # reference
 
-Nichts hier wird gebaut oder ausgeliefert. Das ist Beleg­material.
+Nichts hier wird gebaut oder ausgeliefert. Das ist Belegmaterial.
 
 ## chunks/
 
-Vier Chunks aus dem ursprünglichen Build der Seite plus die kompilierte CSS.
-Sie sind Build-Output, kein Quellcode — Turbopack registriert Module über
-buildspezifische IDs, die nur im damaligen Modulgraphen auflösen. Ausführen
-lassen sie sich also nicht.
+Chunks aus dem ursprünglichen Build der Seite plus die kompilierte CSS. Sie sind
+Build-Output, kein Quellcode — Turbopack registriert Module über buildspezifische
+IDs, die nur im damaligen Modulgraphen auflösen. Ausführen lassen sie sich nicht.
 
 Ihr Wert liegt darin, dass sie der einzige Beleg sind, wie die Interaktivität
-funktioniert hat. Wer die Animationen zurückholen will, findet hier die
-Vorlagen:
+funktioniert hat: Timings, Klassennamen, Inhaltsdaten. Die Dateinamen sind von
+den Build-Hashes auf ihren Inhalt umgestellt.
 
-| Datei | was drinsteht |
-|---|---|
-| `3wftyzc016u3r.js` | Animationen |
-| `2rggsqu1d_pie.js` | Hero, Testimonials, `useIntroReveal` |
-| `1v6d-03cjakf2.js` | Personen-Karussell auf careers, Datenliste |
-| `2oydugapvvbbw.js` | Logo-SVG, Intro-Timing |
-| `3bw4267p3jg49.css` | Ausgangsfassung von `app/globals.css` |
+| Datei | Größe | eigener Code | Inhalt |
+|---|---|---|---|
+| `product-demo.js` | 318 KB | ~99 KB | Produkt-Demo mit Dateiliste (`Disputes_SOP.pdf`, `Training Session.mp4`). Der Rest ist **framer-motion** — die kommt aus npm, nicht von hier. |
+| `mobile-menu.js` | 67 KB | ~6 KB | Radix-Sheet mit dem Mobile-Menü. Bereits nachgebaut als `components/MobileMenu.tsx`. |
+| `home-sections.js` | 55 KB | ~25 KB | Hero, Testimonials (`Anthony Noto`, `Peter Zaffino`), Kennzahlen, `useIntroReveal`, `useRevealHeadline`, `useInView` |
+| `careers-carousel.js` | 28 KB | ~7 KB | Personen-Karussell auf `/careers` samt Namensliste |
+| `intro-sequence.js` | 23 KB | klein | `BurnProvider`, `useBurn`, `DEFAULT_TIMING` — steuert, wann das Intro-Overlay endet. Daran hing die gestaffelte Einblendung der Inhalte. |
+| `original.css` | 50 KB | — | Ausgangsfassung von `app/globals.css` |
 
-Die übrigen elf Chunks waren React- und Next-Runtime, rund 1,5 MB Fremdcode
-ohne eigenen Inhalt. Sie wurden entfernt; über `git log` sind sie bei Bedarf
-noch erreichbar.
+Entfernt wurden neun Chunks mit reiner React-, Next- und Vendor-Runtime, darunter
+Next.js' eingebaute Fehlerseite. Über `git log` sind sie bei Bedarf erreichbar.
+
+### Was davon noch fehlt
+
+Im Next-Projekt nicht nachgebaut sind die gestaffelte Einblendung der Inhalte
+(`useIntroReveal`, betrifft 87 Elemente auf der Startseite), die wortweise
+erscheinenden Headlines (`useRevealHeadline`, 70 `<span>`) und das
+Personen-Karussell. Die Inhaltsdaten — Testimonials, Kennzahlen, Namen — stecken
+in den Chunks, nicht im Markup; beim Zerlegen in Komponenten wären sie der
+natürliche Inhalt einer `content/`-Datei.
 
 ## scripts/
 
@@ -37,6 +45,7 @@ was genau passiert ist.
 | `rebrand.py` | Poetic → supapaint, 517 Ersetzungen |
 | `devideo.py` | `<video>` → Poster-Standbilder |
 | `switchfont.py` | Suisse Intl → Akzidenz-Grotesk Next |
-| `switchlogo.py` | Wortmarke → `assets/supapaint-light.svg` |
+| `switchlogo.py` | Wortmarke → `brand/logo/supapaint-light.svg` |
 
-Weiter in Gebrauch und deshalb in `tools/`: `html2jsx.py` und `deadbuttons.py`.
+Weiter in Gebrauch und deshalb in `tools/`: `html2jsx.py`, `html2md.py`,
+`deadbuttons.py`.

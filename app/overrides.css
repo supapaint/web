@@ -39,3 +39,40 @@
     visibility: hidden;
   }
 }
+
+/* Wortweise erscheinende Headlines, nachgebaut aus reference/chunks/.
+   Original (framer-motion, DEFAULT_TIMING):
+     fadeDuration .05  holdDelay .25  colorDuration .3
+     stagger .05       delay .3       flashColor #221fc3
+   Jedes Wort blendet in .05s ein, haelt bis .25s auf dem Blau und geht
+   dann bis .55s in die Endfarbe ueber. Die Prozentwerte sind .05/.55
+   und .25/.55. Die Verzoegerung je Wort setzt components/Reveal.tsx. */
+@keyframes reveal-word {
+  0% {
+    opacity: 0;
+    color: #221fc3;
+  }
+  9.1% {
+    opacity: 1;
+    color: #221fc3;
+  }
+  45.5% {
+    color: #221fc3;
+  }
+  100% {
+    opacity: 1;
+    color: inherit;
+  }
+}
+
+.reveal-word {
+  animation: 0.55s ease-out both reveal-word;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-word {
+    animation: none;
+    opacity: 1;
+    color: inherit;
+  }
+}

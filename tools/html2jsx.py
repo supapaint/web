@@ -65,6 +65,14 @@ BOOLEAN = {'disabled', 'hidden', 'checked', 'selected', 'multiple', 'muted',
 NUMERIC = {'tabindex', 'colspan', 'rowspan', 'maxlength', 'minlength',
            'rows', 'cols', 'span', 'start'}
 
+MENU_HITS = [0]   # wie oft der Burger-Button je Seite ersetzt wurde
+LINK_HITS = [0]   # wie viele interne <a> zu next/link wurden
+INTRO_HITS = [0]  # ob das Intro-Overlay aus der Seite entfernt wurde
+
+# Interne Ziele: absolute Pfade, aber keine protokollrelativen URLs und
+# keine reinen Anker. mailto: und externe Links bleiben <a>.
+INTERNAL_HREF = re.compile(r'^/(?!/)')
+
 
 def camel(prop):
     parts = prop.strip().split('-')
@@ -126,6 +134,28 @@ def convert_attrs(raw):
     return ' '.join(out)
 
 
+def drop_overlay(markup):
+    """Entfernt das Intro-Overlay samt Inhalt.
+
+    Die Verschachtelung wird gezaehlt statt per Regex geraten -- der Layer
+    enthaelt drei ineinanderliegende <div>, und ein Muster mit drei
+    </div> am Stueck bricht, sobald sich der Zeilenumbruch aendert.
+    """
+    m = re.search(r'<div\b[^>]*class="fixed inset-0 z-\[104\]', markup)
+    if not m:
+        return markup, 0
+    depth, i = 0, m.start()
+    while i < len(markup):
+        if markup.startswith('<div', i):
+            depth += 1
+        elif markup.startswith('</div>', i):
+            depth -= 1
+            if depth == 0:
+                return markup[:m.start()] + markup[i + len('</div>'):], 1
+        i += 1
+    raise ValueError('Intro-Overlay nicht balanciert')
+
+
 def to_jsx(markup):
     markup = re.sub(r'<script\b[^>]*>.*?</script>', '', markup, flags=re.S)
     markup = re.sub(r'<!--.*?-->', '', markup, flags=re.S)      # inkl. <!--$--> Marker
@@ -141,7 +171,18 @@ def to_jsx(markup):
 
     markup = re.sub(r'<style\b[^>]*>(.*?)</style>', stash_style, markup, flags=re.S)
 
-    out, pos = [], 0
+    # Der Burger-Button im Markup ist funktionslos -- das Panel dazu lag in den
+    # Chunks. Er wird durch die nachgebaute Client-Komponente ersetzt.
+    markup, MENU_HITS[0] = re.subn(
+        r'<button\b[^>]*aria-label="Open menu".*?</button>',
+        '<span data-stash-menu="1"></span>', markup, flags=re.S)
+
+    # Das Intro-Overlay steckte in jeder Seite. Mit client-seitigem Routing
+    # liefe es bei jedem Wechsel neu, deshalb kommt es aus den Seiten heraus
+    # und liegt als IntroOverlay im Layout.
+    markup, INTRO_HITS[0] = drop_overlay(markup)
+
+    out, pos, anchors = [], 0, []
     # Attribute bis zum '>' greifen, Anfuehrungszeichen respektieren. Das
     # schliessende '/' wird nachtraeglich abgetrennt -- ein gieriges Muster
     # verschluckt es sonst und laesst z.B. <path .../> unbeendet zurueck.
@@ -153,10 +194,23 @@ def to_jsx(markup):
         if selfclose:
             attrs = attrs.rstrip()[:-1]
         if closing:
-            out.append(f'</{tag}>')
+            # <a> verschachtelt sich nicht, ein Stapel genuegt zur Zuordnung
+            if tag.lower() == 'a' and anchors and anchors.pop():
+                out.append('</Link>')
+            else:
+                out.append(f'</{tag}>')
         else:
             a = convert_attrs(attrs)
             a = (' ' + a) if a else ''
+            if tag.lower() == 'a' and not selfclose:
+                href = re.search(r'href="([^"]*)"', attrs)
+                internal = bool(href and INTERNAL_HREF.match(href.group(1)))
+                anchors.append(internal)
+                if internal:
+                    LINK_HITS[0] += 1
+                    out.append(f'<Link{a}>')
+                    pos = m.end()
+                    continue
             if tag.lower() in VOID or selfclose:
                 out.append(f'<{tag}{a} />')
             else:
@@ -169,10 +223,17 @@ def to_jsx(markup):
         result = result.replace(
             f'<style data-stash-{i}="1"></style>',
             '<style dangerouslySetInnerHTML={{ __html: %s }} />' % json.dumps(css))
+    result = result.replace('<span data-stash-menu="1"></span>',
+                            '<MobileMenu className="lg:hidden" />')
     return result
 
 
 def extract_metadata(head):
+    # Der <head> ist uneinheitlich formatiert: manche <meta> stehen auf einer
+    # Zeile, andere haben einen Umbruch zwischen den Attributen. Ohne diese
+    # Normalisierung faellt genau die Startseiten-Description durch.
+    head = re.sub(r'\s+', ' ', head)
+
     def meta(pattern):
         m = re.search(pattern, head)
         return htmllib.unescape(m.group(1)) if m else None
@@ -217,18 +278,27 @@ def main():
         body = re.search(r'<body[^>]*>(.*?)</body>', raw, re.S).group(1)
 
         md = extract_metadata(head)
+        MENU_HITS[0] = 0
+        LINK_HITS[0] = 0
+        INTRO_HITS[0] = 0
         jsx = to_jsx(body)
 
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         with open(dest, 'w', encoding='utf-8') as f:
-            f.write("import type { Metadata } from 'next'\n\n")
+            f.write("import type { Metadata } from 'next'\n")
+            if LINK_HITS[0]:
+                f.write("import Link from 'next/link'\n")
+            if MENU_HITS[0]:
+                f.write("import { MobileMenu } from '@/components/MobileMenu'\n")
+            f.write("\n")
             f.write('export const metadata: Metadata = ')
             f.write(json.dumps(md, indent=2, ensure_ascii=False))
             f.write('\n\nexport default function %s() {\n  return (\n    <>\n' % name)
             f.write(jsx)
             f.write('\n    </>\n  )\n}\n')
         print(f"  {src:<14} -> {dest:<24} {len(jsx)//1024:>4} KB JSX, "
-              f"{len(md)} Metadaten-Felder")
+              f"{len(md)} Felder, {LINK_HITS[0]:>2} Link, {MENU_HITS[0]}x Menu, "
+              f"{INTRO_HITS[0]}x Intro raus")
 
 
 if __name__ == '__main__':
