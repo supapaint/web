@@ -1,3 +1,4 @@
+import HoverTrail from '@/components/HoverTrail'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { SiteHeader } from '@/components/SiteHeader'
@@ -59,28 +60,28 @@ export default function Home() {
                             99%</p>
                         <p className="absolute bottom-[2cqw] left-[2cqw] w-[68.5cqw] font-sans font-semibold text-white text-[5cqw] leading-[1.1] tracking-[-0.15cqw]">
                             Quality for auto-decisioning fraud</p>
-                        <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-20 overflow-hidden"></div>
+                        <HoverTrail />
                     </div>
                     <div className="relative aspect-[400/440] w-full min-w-0 overflow-hidden [container-type:inline-size]"><img alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/dark-bg.1wq0vbqyhh7zj.webp" /><img alt="Earth surrounded by a data grid" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/inner2.1995wchr2e8oj.webp" />
                         <p className="absolute left-[2cqw] top-[2.75cqw] font-numeral font-bold text-white text-[16cqw] leading-none tracking-[-0.64cqw]">
                             100%</p>
                         <p className="absolute bottom-[2cqw] left-[2cqw] w-[68.5cqw] font-sans font-semibold text-white text-[5cqw] leading-[1.1] tracking-[-0.15cqw]">
                             Process adherence for KYC at a top bank</p>
-                        <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-20 overflow-hidden"></div>
+                        <HoverTrail />
                     </div>
                     <div className="relative aspect-[400/440] w-full min-w-0 overflow-hidden [container-type:inline-size]"><img alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/dark-bg.1wq0vbqyhh7zj.webp" /><img alt="AIG logo" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/inner3.2k0eujwx99d4t.webp" />
                         <p className="absolute left-[2cqw] top-[2.75cqw] font-numeral font-bold text-white text-[16cqw] leading-none tracking-[-0.64cqw]">
                             99%+</p>
                         <p className="absolute bottom-[2cqw] left-[2cqw] w-[68.5cqw] font-sans font-semibold text-white text-[5cqw] leading-[1.1] tracking-[-0.15cqw]">
                             Quality on multi-hour processes</p>
-                        <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-20 overflow-hidden"></div>
+                        <HoverTrail />
                     </div>
                     <div className="relative aspect-[400/440] w-full min-w-0 overflow-hidden [container-type:inline-size]"><img alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/dark-bg.1wq0vbqyhh7zj.webp" /><img alt="Curved building architecture" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/inner-chime.2oaa--quqfy7r.webp" /><img alt="Chime" draggable="false" loading="lazy" width="234" height="68" decoding="async" data-nimg="1" className="absolute left-1/2 top-1/2 w-[58.5cqw] -translate-x-1/2 -translate-y-1/2" style={{"color": "transparent"}} src="/media/chime-logo.0u5jajqlkfs6m.svg" />
                         <p className="absolute left-[2cqw] top-[2.75cqw] font-numeral font-bold text-white text-[16cqw] leading-none tracking-[-0.64cqw]">
                             500,000</p>
                         <p className="absolute bottom-[2cqw] left-[2cqw] w-[68.5cqw] font-sans font-semibold text-white text-[5cqw] leading-[1.1] tracking-[-0.15cqw]">
                             Disputes handled through supapaint-supported workflows</p>
-                        <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-20 overflow-hidden"></div>
+                        <HoverTrail />
                     </div>
                 </section>
                 <section className="mt-[242px] flex flex-col items-center gap-20 px-[30px] max-xl:mt-[160px] max-md:mt-[96px] max-md:gap-12 max-sm:px-5">
@@ -91,7 +92,7 @@ export default function Home() {
                     </div>
                     <div className="relative flex h-[928px] w-full max-w-[1660px] items-center justify-center overflow-hidden border-[0.9px] border-[rgba(33,34,26,0.11)] max-xl:h-auto max-xl:px-12 max-xl:py-24 max-md:px-6 max-md:py-16 max-sm:px-5 max-sm:py-12">
                         <img alt="" draggable="false" decoding="async" data-nimg="fill" className="-z-10 object-cover" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/background.0-hs7l-3m4_i6.webp" />
-                        <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-20 overflow-hidden"></div>
+                        <HoverTrail />
                     </div>
                 </section>
                 <section className="mt-[160px] flex flex-col items-center gap-[100px] px-[30px] max-md:mt-[96px] max-md:gap-12 max-sm:px-5">
@@ -201,8 +202,7 @@ export default function Home() {
                             <p className="relative z-10 w-[360px] max-w-full text-[18px] font-semibold leading-[1.1] tracking-[-0.02em] text-white">
                                 supapaint reviews videos, operating procedures, and historical examples to create the first
                                 draft.</p>
-                            <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-20 overflow-hidden">
-                            </div>
+                            <HoverTrail />
                         </div>
                         <div className="relative flex w-full min-w-0 flex-col justify-between gap-10 overflow-hidden border-[0.9px] border-[rgba(33,34,26,0.11)] bg-black p-[9px] max-lg:gap-12 max-lg:py-12 min-[1720px]:aspect-[546.67/576] min-[1720px]:gap-0">
                             <img alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover object-bottom" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/card-bg.1wq0vbqyhh7zj.webp" /><span className="absolute right-[-1.23px] top-[-0.9px] z-10 size-5 bg-[#221fc3]"></span>
@@ -257,8 +257,7 @@ export default function Home() {
                             <p className="relative z-10 w-[360px] max-w-full text-[18px] font-semibold leading-[1.1] tracking-[-0.02em] text-white">
                                 The system improves based on the feedback of your most talented operators until it
                                 reaches production quality.</p>
-                            <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-20 overflow-hidden">
-                            </div>
+                            <HoverTrail />
                         </div>
                         <div className="relative flex w-full min-w-0 flex-col justify-between gap-10 overflow-hidden border-[0.9px] border-[rgba(33,34,26,0.11)] bg-black p-[9px] max-lg:gap-12 max-lg:py-12 min-[1720px]:aspect-[546.67/576] min-[1720px]:gap-0">
                             <img alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover object-bottom" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/card-bg.1wq0vbqyhh7zj.webp" /><span className="absolute right-[-1.23px] top-[-0.9px] z-10 size-5 bg-[#221fc3]"></span>
@@ -311,8 +310,7 @@ export default function Home() {
                             <p className="relative z-10 w-[360px] max-w-full text-[18px] font-semibold leading-[1.1] tracking-[-0.02em] text-white">
                                 AI maintains the automations, self-healing as enterprise applications and data evolve.
                             </p>
-                            <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-20 overflow-hidden">
-                            </div>
+                            <HoverTrail />
                         </div>
                     </div>
                 </section>
@@ -359,7 +357,7 @@ export default function Home() {
                         </div>
                         <p className="absolute left-[10px] top-[721px] text-[80px] font-semibold leading-[1.1] tracking-[-2.4px] uppercase max-xl:static max-xl:mt-12 max-xl:text-[48px]">
                             AIG</p>
-                        <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-20 overflow-hidden"></div>
+                        <HoverTrail />
                     </div>
                 </section>
                 <section className="mt-[157px] flex flex-col items-center gap-10 px-[30px] max-md:mt-[96px] max-sm:px-5">
@@ -465,7 +463,7 @@ export default function Home() {
                             AI has the potential to be this incredible evolutionary force that can change everything
                             about how we work, how businesses run, and how we improve things at a rate we’ve never seen
                             before.</p>
-                        <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-20 overflow-hidden"></div>
+                        <HoverTrail />
                     </div>
                 </section>
                 <section className="mt-[270px] mb-[212px] flex flex-col items-center gap-10 px-[30px] max-md:mt-[140px] max-md:mb-[140px] max-sm:mt-[96px] max-sm:mb-[96px] max-sm:px-5">
