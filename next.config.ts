@@ -1,9 +1,7 @@
 import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
-  // Der Snapshot ist rein statisch; ein Export laesst sich direkt hosten.
-  // Fuer `next dev` / `next start` ohne Wirkung.
-  output: 'export',
+  // Kein statischer Export: die Middleware (Passwortsperre) braucht den Server.
   // Erzeugt product/index.html statt product.html, damit die Links im Markup
   // (href="/product") auf jedem statischen Host aufloesen -- so wie im Original.
   trailingSlash: true,
