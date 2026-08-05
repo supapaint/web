@@ -1,9 +1,7 @@
 import type { Metadata } from 'next'
 import './globals.css'
 import './overrides.css'
-import { Reveal } from '@/components/Reveal'
 import { Testimonials } from '@/components/Testimonials'
-import { IntroOverlay } from '@/components/IntroOverlay'
 
 // Die Klasse auf <html> stammt aus dem Snapshot und setzt --font-suisse.
 // Sie zeigt inzwischen auf Akzidenz-Grotesk Next; der Name ist ein
@@ -28,9 +26,7 @@ export default function RootLayout({
     <html lang="en" className={`${FONT_VARIABLE_CLASS} h-full`}>
       <body className="min-h-screen flex flex-col font-sans antialiased">
         {children}
-        <Reveal />
         <Testimonials />
-        <IntroOverlay />
       </body>
     </html>
   )

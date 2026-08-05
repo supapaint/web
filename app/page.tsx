@@ -1,4 +1,3 @@
-import HoverTrail from '@/components/HoverTrail'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { SiteHeader } from '@/components/SiteHeader'
@@ -60,39 +59,39 @@ export default function Home() {
                             99%</p>
                         <p className="absolute bottom-[2cqw] left-[2cqw] w-[68.5cqw] font-sans font-semibold text-white text-[5cqw] leading-[1.1] tracking-[-0.15cqw]">
                             Quality for auto-decisioning fraud</p>
-                        <HoverTrail />
+                        
                     </div>
                     <div className="relative aspect-[400/440] w-full min-w-0 overflow-hidden [container-type:inline-size]"><img alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/dark-bg.1wq0vbqyhh7zj.webp" /><img alt="Earth surrounded by a data grid" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/inner2.1995wchr2e8oj.webp" />
                         <p className="absolute left-[2cqw] top-[2.75cqw] font-numeral font-bold text-white text-[16cqw] leading-none tracking-[-0.64cqw]">
                             100%</p>
                         <p className="absolute bottom-[2cqw] left-[2cqw] w-[68.5cqw] font-sans font-semibold text-white text-[5cqw] leading-[1.1] tracking-[-0.15cqw]">
                             Process adherence for KYC at a top bank</p>
-                        <HoverTrail />
+                        
                     </div>
                     <div className="relative aspect-[400/440] w-full min-w-0 overflow-hidden [container-type:inline-size]"><img alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/dark-bg.1wq0vbqyhh7zj.webp" /><img alt="AIG logo" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/inner3.2k0eujwx99d4t.webp" />
                         <p className="absolute left-[2cqw] top-[2.75cqw] font-numeral font-bold text-white text-[16cqw] leading-none tracking-[-0.64cqw]">
                             99%+</p>
                         <p className="absolute bottom-[2cqw] left-[2cqw] w-[68.5cqw] font-sans font-semibold text-white text-[5cqw] leading-[1.1] tracking-[-0.15cqw]">
                             Quality on multi-hour processes</p>
-                        <HoverTrail />
+                        
                     </div>
                     <div className="relative aspect-[400/440] w-full min-w-0 overflow-hidden [container-type:inline-size]"><img alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/dark-bg.1wq0vbqyhh7zj.webp" /><img alt="Curved building architecture" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/inner-chime.2oaa--quqfy7r.webp" /><img alt="Chime" draggable="false" loading="lazy" width="234" height="68" decoding="async" data-nimg="1" className="absolute left-1/2 top-1/2 w-[58.5cqw] -translate-x-1/2 -translate-y-1/2" style={{"color": "transparent"}} src="/media/chime-logo.0u5jajqlkfs6m.svg" />
                         <p className="absolute left-[2cqw] top-[2.75cqw] font-numeral font-bold text-white text-[16cqw] leading-none tracking-[-0.64cqw]">
                             500,000</p>
                         <p className="absolute bottom-[2cqw] left-[2cqw] w-[68.5cqw] font-sans font-semibold text-white text-[5cqw] leading-[1.1] tracking-[-0.15cqw]">
                             Disputes handled through supapaint-supported workflows</p>
-                        <HoverTrail />
+                        
                     </div>
                 </section>
                 <section className="mt-[242px] flex flex-col items-center gap-20 px-[30px] max-xl:mt-[160px] max-md:mt-[96px] max-md:gap-12 max-sm:px-5">
                     <div className="flex flex-col items-center gap-[50px] text-center font-semibold leading-none text-black max-md:gap-8">
                         <h2 className="text-[56px] tracking-[-0.04em] max-xl:text-[44px] max-md:text-[32px]">supapaint is a
                             learning machine.</h2>
-                        <p className="w-[580px] text-[36px] tracking-[-0.04em] max-xl:w-full max-xl:max-w-[580px] max-xl:text-[30px] max-md:text-[24px]" aria-label="An AI system that learns like AI, but runs with the precision of code."><span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>An</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>AI</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>system</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>that</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>learns</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>like</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>AI,</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>but</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>runs</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>with</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>the</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>precision</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>of</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>code.</span></p>
+                        <p className="w-[580px] text-[36px] tracking-[-0.04em] max-xl:w-full max-xl:max-w-[580px] max-xl:text-[30px] max-md:text-[24px]" aria-label="An AI system that learns like AI, but runs with the precision of code."><span aria-hidden="true">An</span> <span aria-hidden="true">AI</span> <span aria-hidden="true">system</span> <span aria-hidden="true">that</span> <span aria-hidden="true">learns</span> <span aria-hidden="true">like</span> <span aria-hidden="true">AI,</span> <span aria-hidden="true">but</span> <span aria-hidden="true">runs</span> <span aria-hidden="true">with</span> <span aria-hidden="true">the</span> <span aria-hidden="true">precision</span> <span aria-hidden="true">of</span> <span aria-hidden="true">code.</span></p>
                     </div>
                     <div className="relative flex h-[928px] w-full max-w-[1660px] items-center justify-center overflow-hidden border-[0.9px] border-[rgba(33,34,26,0.11)] max-xl:h-auto max-xl:px-12 max-xl:py-24 max-md:px-6 max-md:py-16 max-sm:px-5 max-sm:py-12">
                         <img alt="" draggable="false" decoding="async" data-nimg="fill" className="-z-10 object-cover" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/background.0-hs7l-3m4_i6.webp" />
-                        <HoverTrail />
+                        
                     </div>
                 </section>
                 <section className="mt-[160px] flex flex-col items-center gap-[100px] px-[30px] max-md:mt-[96px] max-md:gap-12 max-sm:px-5">
@@ -101,7 +100,7 @@ export default function Home() {
                             <p className="text-body font-bold uppercase tracking-[-0.56px] text-black">Features</p>
                         </div>
                         <h2 className="text-center text-[36px] font-semibold leading-none tracking-[-0.04em] text-black max-md:text-[28px]" aria-label="Upload procedures and training materials. Learn from expert feedback. Recover when systems change.">
-                            <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>Upload</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>procedures</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>and</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>training</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>materials.</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>Learn</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>from</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>expert</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>feedback.</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>Recover</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>when</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>systems</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>change.</span></h2>
+                            <span aria-hidden="true">Upload</span> <span aria-hidden="true">procedures</span> <span aria-hidden="true">and</span> <span aria-hidden="true">training</span> <span aria-hidden="true">materials.</span> <span aria-hidden="true">Learn</span> <span aria-hidden="true">from</span> <span aria-hidden="true">expert</span> <span aria-hidden="true">feedback.</span> <span aria-hidden="true">Recover</span> <span aria-hidden="true">when</span> <span aria-hidden="true">systems</span> <span aria-hidden="true">change.</span></h2>
                     </div>
                     <div className="grid w-full max-w-[1660px] grid-cols-3 gap-[10px] max-lg:grid-cols-1">
                         <div className="relative flex w-full min-w-0 flex-col justify-between gap-10 overflow-hidden border-[0.9px] border-[rgba(33,34,26,0.11)] bg-black p-[9px] max-lg:gap-12 max-lg:py-12 min-[1720px]:aspect-[546.67/576] min-[1720px]:gap-0">
@@ -114,7 +113,7 @@ export default function Home() {
                                 <div className="flex max-w-[560px] flex-col items-center w-full [zoom:0.7] lg:[zoom:0.55] xl:[zoom:0.65] min-[1720px]:[zoom:0.75]">
                                     <div className="relative flex min-h-[280px] w-full flex-col justify-between gap-6 rounded-[28px] border border-[#1F1500]/10 bg-[#FDFDFC] p-5 shadow-[0_8px_40px_rgba(0,0,0,0.05),0_12px_32px_-16px_rgba(0,0,51,0.06)]">
                                         <div className="flex flex-wrap gap-3">
-                                            <div className="relative flex w-[calc(50%-6px)] items-center gap-2.5 rounded-xl border border-black/15 bg-white py-2.5 pl-3 pr-7 max-sm:w-full" style={{"opacity": "0", "transform": "translateY(12px) scale(0.85)"}}><svg width="30" height="36" viewBox="0 0 30 36" fill="none" className="h-auto w-6 shrink-0 max-sm:w-5">
+                                            <div className="relative flex w-[calc(50%-6px)] items-center gap-2.5 rounded-xl border border-black/15 bg-white py-2.5 pl-3 pr-7 max-sm:w-full"><svg width="30" height="36" viewBox="0 0 30 36" fill="none" className="h-auto w-6 shrink-0 max-sm:w-5">
                                                     <path d="M2 2h17l9 9v23H2V2Z" fill="white" stroke="#FC1313" strokeWidth="2.2"></path>
                                                     <path d="M19 2v9h9" stroke="#FC1313" strokeWidth="2.2" fill="none">
                                                     </path>
@@ -126,7 +125,7 @@ export default function Home() {
                                                         <path d="M1 1l6 6M7 1L1 7" stroke="white" strokeWidth="1.4" strokeLinecap="round"></path>
                                                     </svg></span>
                                             </div>
-                                            <div className="relative flex w-[calc(50%-6px)] items-center gap-2.5 rounded-xl border border-black/15 bg-white py-2.5 pl-3 pr-7 max-sm:w-full" style={{"opacity": "0", "transform": "translateY(12px) scale(0.85)"}}><svg width="30" height="36" viewBox="0 0 30 36" fill="none" className="h-auto w-6 shrink-0 max-sm:w-5">
+                                            <div className="relative flex w-[calc(50%-6px)] items-center gap-2.5 rounded-xl border border-black/15 bg-white py-2.5 pl-3 pr-7 max-sm:w-full"><svg width="30" height="36" viewBox="0 0 30 36" fill="none" className="h-auto w-6 shrink-0 max-sm:w-5">
                                                     <path d="M2 2h17l9 9v23H2V2Z" fill="white" stroke="#FC1313" strokeWidth="2.2"></path>
                                                     <path d="M19 2v9h9" stroke="#FC1313" strokeWidth="2.2" fill="none">
                                                     </path>
@@ -137,7 +136,7 @@ export default function Home() {
                                                         <path d="M1 1l6 6M7 1L1 7" stroke="white" strokeWidth="1.4" strokeLinecap="round"></path>
                                                     </svg></span>
                                             </div>
-                                            <div className="relative flex w-[calc(50%-6px)] items-center gap-2.5 rounded-xl border border-black/15 bg-white py-2.5 pl-3 pr-7 max-sm:w-full" style={{"opacity": "0", "transform": "translateY(12px) scale(0.85)"}}><svg width="30" height="36" viewBox="0 0 30 36" fill="none" className="h-auto w-6 shrink-0 max-sm:w-5">
+                                            <div className="relative flex w-[calc(50%-6px)] items-center gap-2.5 rounded-xl border border-black/15 bg-white py-2.5 pl-3 pr-7 max-sm:w-full"><svg width="30" height="36" viewBox="0 0 30 36" fill="none" className="h-auto w-6 shrink-0 max-sm:w-5">
                                                     <path d="M2 2h17l9 9v23H2V2Z" fill="white" stroke="#3279FC" strokeWidth="2.2"></path>
                                                     <path d="M19 2v9h9" stroke="#3279FC" strokeWidth="2.2" fill="none">
                                                     </path>
@@ -149,7 +148,7 @@ export default function Home() {
                                                         <path d="M1 1l6 6M7 1L1 7" stroke="white" strokeWidth="1.4" strokeLinecap="round"></path>
                                                     </svg></span>
                                             </div>
-                                            <div className="relative flex w-[calc(50%-6px)] items-center gap-2.5 rounded-xl border border-black/15 bg-white py-2.5 pl-3 pr-7 max-sm:w-full" style={{"opacity": "0", "transform": "translateY(12px) scale(0.85)"}}><svg width="30" height="36" viewBox="0 0 30 36" fill="none" className="h-auto w-6 shrink-0 max-sm:w-5">
+                                            <div className="relative flex w-[calc(50%-6px)] items-center gap-2.5 rounded-xl border border-black/15 bg-white py-2.5 pl-3 pr-7 max-sm:w-full"><svg width="30" height="36" viewBox="0 0 30 36" fill="none" className="h-auto w-6 shrink-0 max-sm:w-5">
                                                     <path d="M2 2h17l9 9v23H2V2Z" fill="white" stroke="#16A34A" strokeWidth="2.2"></path>
                                                     <path d="M19 2v9h9" stroke="#16A34A" strokeWidth="2.2" fill="none">
                                                     </path>
@@ -174,7 +173,7 @@ export default function Home() {
                                                     </svg></span></div>
                                         </div>
                                         <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
-                                            <div className="flex flex-col items-center gap-3" style={{"opacity": "0", "transform": "translateY(190px)"}}><svg width="76" height="62" viewBox="0 0 76 62" fill="none" className="h-auto w-16">
+                                            <div className="flex flex-col items-center gap-3"><svg width="76" height="62" viewBox="0 0 76 62" fill="none" className="h-auto w-16">
                                                     <path d="M6 9a5 5 0 0 1 5-5h17l6 6h31a5 5 0 0 1 5 5v37a5 5 0 0 1-5 5H11a5 5 0 0 1-5-5V9Z" fill="#3E97F4"></path>
                                                     <path d="M3 19a5 5 0 0 1 5-5h60a5 5 0 0 1 5 5v33a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V19Z" fill="#74BCFF"></path>
                                                     <rect x="22" y="23" width="32" height="25" rx="3" fill="#2E86E8">
@@ -202,7 +201,7 @@ export default function Home() {
                             <p className="relative z-10 w-[360px] max-w-full text-[18px] font-semibold leading-[1.1] tracking-[-0.02em] text-white">
                                 supapaint reviews videos, operating procedures, and historical examples to create the first
                                 draft.</p>
-                            <HoverTrail />
+                            
                         </div>
                         <div className="relative flex w-full min-w-0 flex-col justify-between gap-10 overflow-hidden border-[0.9px] border-[rgba(33,34,26,0.11)] bg-black p-[9px] max-lg:gap-12 max-lg:py-12 min-[1720px]:aspect-[546.67/576] min-[1720px]:gap-0">
                             <img alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover object-bottom" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/card-bg.1wq0vbqyhh7zj.webp" /><span className="absolute right-[-1.23px] top-[-0.9px] z-10 size-5 bg-[#221fc3]"></span>
@@ -212,7 +211,7 @@ export default function Home() {
                             </div>
                             <div aria-hidden="true" className="relative z-10 flex min-h-0 flex-1 items-center justify-center overflow-hidden px-6 py-6 min-[1720px]:py-10">
                                 <div className="flex max-w-[560px] flex-col w-full [zoom:0.7] lg:[zoom:0.55] xl:[zoom:0.65] min-[1720px]:[zoom:0.75]">
-                                    <div className="flex w-[92%] flex-col gap-3.5 rounded-2xl border border-[#1F1500]/10 bg-[#FDFDFC] p-5 pb-7 shadow-[0_8px_40px_rgba(0,0,0,0.05),0_12px_32px_-16px_rgba(0,0,51,0.06)]" style={{"opacity": "0", "transform": "translateY(16px)"}}>
+                                    <div className="flex w-[92%] flex-col gap-3.5 rounded-2xl border border-[#1F1500]/10 bg-[#FDFDFC] p-5 pb-7 shadow-[0_8px_40px_rgba(0,0,0,0.05),0_12px_32px_-16px_rgba(0,0,51,0.06)]">
                                         <h4 className="text-[14px] font-semibold tracking-[-0.01em] text-black">1. Card
                                             Freeze / Unfreeze Check</h4>
                                         <p className="flex items-start gap-2 text-[13px] leading-relaxed text-black/80">
@@ -242,7 +241,7 @@ export default function Home() {
                                             </div>
                                         </div>
                                     </div>
-                                    <div className="z-10 mt-[-44px] flex w-[64%] flex-col self-end rounded-2xl border border-[#1F1500]/10 bg-white p-5 shadow-[0_8px_40px_rgba(0,0,0,0.1),0_12px_32px_-16px_rgba(0,0,51,0.1)] max-sm:w-[88%]" style={{"opacity": "0", "transform": "translateY(14px) scale(0.92)"}}>
+                                    <div className="z-10 mt-[-44px] flex w-[64%] flex-col self-end rounded-2xl border border-[#1F1500]/10 bg-white p-5 shadow-[0_8px_40px_rgba(0,0,0,0.1),0_12px_32px_-16px_rgba(0,0,51,0.1)] max-sm:w-[88%]">
                                         <div className="relative text-[13px] leading-relaxed text-black"><span className="invisible">Our SOP only checks 8 hours, but these transactions
                                                 span 12 — widening to 16 hours could catch more first-party fraud
                                                 patterns and improve decision quality.   Can you update?</span>
@@ -257,7 +256,7 @@ export default function Home() {
                             <p className="relative z-10 w-[360px] max-w-full text-[18px] font-semibold leading-[1.1] tracking-[-0.02em] text-white">
                                 The system improves based on the feedback of your most talented operators until it
                                 reaches production quality.</p>
-                            <HoverTrail />
+                            
                         </div>
                         <div className="relative flex w-full min-w-0 flex-col justify-between gap-10 overflow-hidden border-[0.9px] border-[rgba(33,34,26,0.11)] bg-black p-[9px] max-lg:gap-12 max-lg:py-12 min-[1720px]:aspect-[546.67/576] min-[1720px]:gap-0">
                             <img alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async" data-nimg="fill" className="object-cover object-bottom" style={{"position": "absolute", "height": "100%", "width": "100%", "left": "0", "top": "0", "right": "0", "bottom": "0", "color": "transparent"}} src="/media/card-bg.1wq0vbqyhh7zj.webp" /><span className="absolute right-[-1.23px] top-[-0.9px] z-10 size-5 bg-[#221fc3]"></span>
@@ -267,7 +266,7 @@ export default function Home() {
                             </div>
                             <div aria-hidden="true" className="relative z-10 flex min-h-0 flex-1 items-center justify-center overflow-hidden px-6 py-6 min-[1720px]:py-10">
                                 <div className="relative flex max-w-[560px] flex-col w-full [zoom:0.7] lg:[zoom:0.55] xl:[zoom:0.65] min-[1720px]:[zoom:0.75]">
-                                    <div className="flex w-full flex-col overflow-hidden rounded-2xl border border-[#1F1500]/10 bg-[#FDFDFC] shadow-[0_8px_40px_rgba(0,0,0,0.05),0_12px_32px_-16px_rgba(0,0,51,0.06)]" style={{"opacity": "0", "transform": "translateY(16px)"}}>
+                                    <div className="flex w-full flex-col overflow-hidden rounded-2xl border border-[#1F1500]/10 bg-[#FDFDFC] shadow-[0_8px_40px_rgba(0,0,0,0.05),0_12px_32px_-16px_rgba(0,0,51,0.06)]">
                                         <div className="flex items-center border-b border-black/6 bg-black/3 px-4 py-2.5">
                                             <span className="flex gap-1.5"><span className="size-2 rounded-full bg-black/10"></span><span className="size-2 rounded-full bg-black/10"></span><span className="size-2 rounded-full bg-black/10"></span></span><span className="mx-auto rounded-full bg-black/5 px-4 py-1 text-[11px] text-black/35">ellisonbank.internal/disputes</span><span className="w-[34px]" aria-hidden="true"></span></div>
                                         <div className="flex items-center justify-between border-b border-black/6 px-5 py-3">
@@ -275,7 +274,7 @@ export default function Home() {
                                                 Management</span><span className="h-2 rounded-full w-16 bg-black/6"></span>
                                         </div>
                                         <div className="flex items-center gap-5 border-b border-black/6 px-5 pt-3 text-[11px]">
-                                            <span className="border-b-2 border-black/40 pb-2 font-medium text-black/55">Overview</span><span className="grid w-[84px] pb-2 text-center"><span className="self-center [grid-area:1/1] text-black/35" style={{"opacity": "1"}}>Documents</span><span className="animate-pulse self-stretch rounded-full border border-dashed border-black/30 [grid-area:1/1]" style={{"opacity": "0"}}></span><span className="self-center rounded-full bg-amber-400/20 px-2 py-0.5 text-amber-700 [grid-area:1/1]" style={{"opacity": "0", "transform": "scale(0.9)"}}>Attachments</span></span>
+                                            <span className="border-b-2 border-black/40 pb-2 font-medium text-black/55">Overview</span><span className="grid w-[84px] pb-2 text-center"><span className="self-center [grid-area:1/1] text-black/35" style={{"opacity": "1"}}>Documents</span><span className="animate-pulse self-stretch rounded-full border border-dashed border-black/30 [grid-area:1/1]"></span><span className="self-center rounded-full bg-amber-400/20 px-2 py-0.5 text-amber-700 [grid-area:1/1]">Attachments</span></span>
                                         </div>
                                         <div className="grid grid-cols-[1fr_1.8fr] gap-4 p-5">
                                             <div className="flex flex-col gap-3 rounded-xl border border-black/10 p-3.5">
@@ -297,7 +296,7 @@ export default function Home() {
                                         </div>
                                     </div>
                                     <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
-                                        <div className="flex w-[72%] flex-col gap-2 rounded-2xl border border-[#1F1500]/10 bg-white p-5 shadow-[0_8px_40px_rgba(0,0,0,0.1),0_12px_32px_-16px_rgba(0,0,51,0.1)]" style={{"opacity": "0", "transform": "translateY(14px) scale(0.92)"}}><span className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-black/40"><span className="size-1.5 animate-pulse rounded-full bg-amber-500"></span>Recovering</span>
+                                        <div className="flex w-[72%] flex-col gap-2 rounded-2xl border border-[#1F1500]/10 bg-white p-5 shadow-[0_8px_40px_rgba(0,0,0,0.1),0_12px_32px_-16px_rgba(0,0,51,0.1)]"><span className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-black/40"><span className="size-1.5 animate-pulse rounded-full bg-amber-500"></span>Recovering</span>
                                             <h4 className="text-[14px] font-semibold tracking-[-0.01em] text-black">Found
                                                 the “Attachments” tab</h4>
                                             <p className="text-[13px] leading-relaxed text-black/60">The “Documents” tab was
@@ -310,7 +309,7 @@ export default function Home() {
                             <p className="relative z-10 w-[360px] max-w-full text-[18px] font-semibold leading-[1.1] tracking-[-0.02em] text-white">
                                 AI maintains the automations, self-healing as enterprise applications and data evolve.
                             </p>
-                            <HoverTrail />
+                            
                         </div>
                     </div>
                 </section>
@@ -318,7 +317,7 @@ export default function Home() {
                     <div className="relative h-[800px] w-full max-xl:h-auto max-xl:px-[30px] max-xl:py-16 max-sm:px-5">
                         <div className="absolute left-[15px] top-[10px] font-numeral text-[50px] font-bold leading-none tracking-[-1.5px] uppercase max-xl:static max-xl:text-[32px]">
                             1</div>
-                        <p className="absolute left-[15px] top-[74px] w-[146px] text-[23px] font-semibold leading-[0.95] tracking-[-0.92px] max-xl:static max-xl:mt-2 max-xl:w-auto max-xl:text-[18px]" aria-label="How companies use supapaint"><span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>How</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>companies</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>use</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>supapaint</span></p>
+                        <p className="absolute left-[15px] top-[74px] w-[146px] text-[23px] font-semibold leading-[0.95] tracking-[-0.92px] max-xl:static max-xl:mt-2 max-xl:w-auto max-xl:text-[18px]" aria-label="How companies use supapaint"><span aria-hidden="true">How</span> <span aria-hidden="true">companies</span> <span aria-hidden="true">use</span> <span aria-hidden="true">supapaint</span></p>
                         <div className="absolute right-[3px] top-[5px] max-xl:hidden"><img alt="" aria-hidden="true" draggable="false" loading="lazy" width="196" height="155" decoding="async" data-nimg="1" className="h-[155px] w-[196px] object-cover" style={{"color": "transparent"}} src="/media/accent.3dqia-oy37pkx.webp" /></div>
                         <div className="absolute left-1/2 top-1/2 flex w-[800px] -translate-x-1/2 -translate-y-1/2 flex-col items-start gap-10 max-xl:static max-xl:mt-10 max-xl:w-full max-xl:translate-x-0 max-xl:translate-y-0">
                             <div className="grid w-full">
@@ -357,13 +356,13 @@ export default function Home() {
                         </div>
                         <p className="absolute left-[10px] top-[721px] text-[80px] font-semibold leading-[1.1] tracking-[-2.4px] uppercase max-xl:static max-xl:mt-12 max-xl:text-[48px]">
                             AIG</p>
-                        <HoverTrail />
+                        
                     </div>
                 </section>
                 <section className="mt-[157px] flex flex-col items-center gap-10 px-[30px] max-md:mt-[96px] max-sm:px-5">
                     <div className="relative w-[1060px] max-xl:w-full">
                         <h2 className="text-[41px] font-semibold leading-none tracking-[-0.04em] text-black [text-indent:110px] max-xl:text-[32px] max-lg:text-center max-lg:[text-indent:0px] max-md:text-[26px]" aria-label="Those who understand business and AI have become some of the most valuable people in the world.">
-                            <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>Those</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>who</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>understand</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>business</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>and</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>AI</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>have</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>become</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>some</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>of</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>the</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>most</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>valuable</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>people</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>in</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>the</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>world.</span></h2>
+                            <span aria-hidden="true">Those</span> <span aria-hidden="true">who</span> <span aria-hidden="true">understand</span> <span aria-hidden="true">business</span> <span aria-hidden="true">and</span> <span aria-hidden="true">AI</span> <span aria-hidden="true">have</span> <span aria-hidden="true">become</span> <span aria-hidden="true">some</span> <span aria-hidden="true">of</span> <span aria-hidden="true">the</span> <span aria-hidden="true">most</span> <span aria-hidden="true">valuable</span> <span aria-hidden="true">people</span> <span aria-hidden="true">in</span> <span aria-hidden="true">the</span> <span aria-hidden="true">world.</span></h2>
                         <div className="absolute left-0 top-[14px] flex items-center gap-[7px] max-lg:static max-lg:left-auto max-lg:top-auto max-lg:mt-6 max-lg:justify-center">
                             <span className="size-[10px] rounded-[14.5px] bg-black"></span>
                             <p className="text-body font-bold uppercase tracking-[-0.56px] text-black">Careers</p>
@@ -414,7 +413,7 @@ export default function Home() {
                                 <p className="text-body font-bold uppercase tracking-[-0.56px] text-black">Security</p>
                             </div>
                             <div className="flex justify-between max-lg:flex-col max-lg:gap-8">
-                                <h2 className="w-[446px] text-[40px] font-semibold leading-none tracking-[-0.04em] text-black max-lg:w-full max-xl:text-[32px] max-md:text-[26px]" aria-label="Enterprise-grade security and controls."><span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>Enterprise-grade</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>security</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>and</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>controls.</span></h2>
+                                <h2 className="w-[446px] text-[40px] font-semibold leading-none tracking-[-0.04em] text-black max-lg:w-full max-xl:text-[32px] max-md:text-[26px]" aria-label="Enterprise-grade security and controls."><span aria-hidden="true">Enterprise-grade</span> <span aria-hidden="true">security</span> <span aria-hidden="true">and</span> <span aria-hidden="true">controls.</span></h2>
                                 <div className="flex w-[440px] flex-col gap-[19.2px] text-[16px] font-semibold leading-[1.2] tracking-[-0.32px] text-black max-lg:w-full">
                                     <p>Security architected for the world&#x27;s most regulated workflows.</p>
                                     <p>All your data stays in your environment: supapaint processes data in-transit with
@@ -446,28 +445,28 @@ export default function Home() {
                         <p className="absolute left-[15px] top-[15px] text-[16px] font-semibold leading-[1.1] tracking-[-0.48px] max-xl:static">
                             Backed by</p>
                         <div className="absolute left-[10px] top-[15px] w-[1010px] text-[100px] font-bold uppercase leading-[0.8] tracking-[-4px] max-xl:static max-xl:mt-4 max-xl:w-auto max-xl:text-[56px] max-md:text-[40px]">
-                            <p className="text-right max-xl:text-left" aria-label="founders fund"><span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>founders</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>fund</span></p>
-                            <p className="" aria-label="Kleiner Perkins"><span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>Kleiner</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>Perkins</span></p>
+                            <p className="text-right max-xl:text-left" aria-label="founders fund"><span aria-hidden="true">founders</span> <span aria-hidden="true">fund</span></p>
+                            <p className="" aria-label="Kleiner Perkins"><span aria-hidden="true">Kleiner</span> <span aria-hidden="true">Perkins</span></p>
                         </div>
                         <div className="absolute left-1/2 top-1/2 size-[20px] -translate-x-1/2 -translate-y-1/2 bg-[#221fc3] max-xl:hidden">
                         </div>
                         <div className="absolute bottom-[10px] right-[10px] flex w-[487px] flex-col items-end max-xl:static max-xl:mt-12 max-xl:w-full max-xl:items-start">
-                            <p className="mb-2 text-[16px] font-semibold leading-[1.1] tracking-[-0.48px]" aria-label="with participation from"><span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>with</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>participation</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>from</span></p>
+                            <p className="mb-2 text-[16px] font-semibold leading-[1.1] tracking-[-0.48px]" aria-label="with participation from"><span aria-hidden="true">with</span> <span aria-hidden="true">participation</span> <span aria-hidden="true">from</span></p>
                             <div className="flex w-full flex-col items-end text-[52px] font-bold uppercase leading-none tracking-[-2.08px] max-xl:items-start max-md:text-[36px]">
-                                <p className="" aria-label="open ai"><span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>open</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>ai</span></p>
-                                <p className="" aria-label="first harmonic"><span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>first</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>harmonic</span></p>
-                                <p className="" aria-label="genius ventures"><span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>genius</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>ventures</span></p>
+                                <p className="" aria-label="open ai"><span aria-hidden="true">open</span> <span aria-hidden="true">ai</span></p>
+                                <p className="" aria-label="first harmonic"><span aria-hidden="true">first</span> <span aria-hidden="true">harmonic</span></p>
+                                <p className="" aria-label="genius ventures"><span aria-hidden="true">genius</span> <span aria-hidden="true">ventures</span></p>
                             </div>
                         </div>
                         <p className="absolute bottom-[17px] left-[10px] w-[480px] text-[16px] font-semibold leading-[1.1] tracking-[-0.48px] max-xl:static max-xl:mt-4 max-xl:w-full max-xl:max-w-[480px]">
                             AI has the potential to be this incredible evolutionary force that can change everything
                             about how we work, how businesses run, and how we improve things at a rate we’ve never seen
                             before.</p>
-                        <HoverTrail />
+                        
                     </div>
                 </section>
                 <section className="mt-[270px] mb-[212px] flex flex-col items-center gap-10 px-[30px] max-md:mt-[140px] max-md:mb-[140px] max-sm:mt-[96px] max-sm:mb-[96px] max-sm:px-5">
-                    <h2 className="w-[620px] text-center text-[72px] font-semibold leading-none tracking-[-0.04em] text-black max-xl:w-full max-xl:max-w-[620px] max-xl:text-[56px] max-md:text-[38px]" aria-label="What you see is what you paint."><span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>What</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>you</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>see</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>is</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>what</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>you</span> <span aria-hidden="true" style={{"opacity": "0", "color": "#221fc3"}}>paint.</span></h2>
+                    <h2 className="w-[620px] text-center text-[72px] font-semibold leading-none tracking-[-0.04em] text-black max-xl:w-full max-xl:max-w-[620px] max-xl:text-[56px] max-md:text-[38px]" aria-label="What you see is what you paint."><span aria-hidden="true">What</span> <span aria-hidden="true">you</span> <span aria-hidden="true">see</span> <span aria-hidden="true">is</span> <span aria-hidden="true">what</span> <span aria-hidden="true">you</span> <span aria-hidden="true">paint.</span></h2>
                     <div className="flex items-center gap-3 max-sm:flex-wrap max-sm:justify-center"><a href="mailto:hello@supapaint.com" className="flex items-center justify-center rounded-[63px] bg-black p-3 text-[14px] font-semibold capitalize leading-none tracking-[-0.42px] text-cream transition-opacity duration-200 ease-out hover:opacity-80">Work
                             With Us</a><Link href="/careers" className="flex items-center justify-center rounded-[63px] bg-[#808080]/20 p-3 text-[14px] font-semibold capitalize leading-none tracking-[-0.42px] text-black transition-opacity duration-200 ease-out hover:opacity-80">Explore
                             Careers</Link></div>
