@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from 'react'
 // Raster 26, Quadrat 20x20 mit Versatz 3, Mindestbewegung 13, Sicherheitsabstand
 // 28 zu bedienbaren Elementen, Lebensdauer 240-660 ms, hoechstens 70 gleichzeitig.
 const GRID = 26
-const OFFSET = 3
+const OFFSET = 2
 const SIZE = 20
 const MIN_MOVE = 13
 const KEEP_CLEAR = 28
