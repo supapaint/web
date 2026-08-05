@@ -70,7 +70,7 @@ export function MobileMenu({ className = '' }: { className?: string }) {
         aria-expanded={open}
         data-state={state}
         onClick={() => setOpen(true)}
-        className={`inline-flex h-7 w-7 items-center justify-center text-black ${className}`}
+        className={`inline-flex h-7 w-7 items-center justify-center text-black ${className} hover:underline`}
       >
         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" className="h-7 w-7">
           <path d="M3 6h14M3 10h14M3 14h14" strokeWidth={1.5} strokeLinecap="round" />
@@ -95,14 +95,14 @@ export function MobileMenu({ className = '' }: { className?: string }) {
               className="menu-row flex items-center justify-between px-5 pt-5"
               style={row(0)}
             >
-              <Link href="/" aria-label="supapaint home" onClick={() => setOpen(false)}>
+              <Link className="hover:underline" href="/" aria-label="supapaint home" onClick={() => setOpen(false)}>
                 <Wordmark className="h-[26px] w-[107.28px] text-black" />
               </Link>
               <button
                 type="button"
                 aria-label="Close menu"
                 onClick={() => setOpen(false)}
-                className="inline-flex h-7 w-7 items-center justify-center text-black"
+                className="inline-flex h-7 w-7 items-center justify-center text-black hover:underline"
               >
                 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" className="h-7 w-7">
                   <path d="M5 5l10 10M15 5L5 15" strokeWidth={1.5} strokeLinecap="round" />
@@ -117,7 +117,7 @@ export function MobileMenu({ className = '' }: { className?: string }) {
                   href={item.href}
                   onClick={() => setOpen(false)}
                   style={row(i + 1)}
-                  className="menu-row text-[40px] font-semibold capitalize leading-none tracking-[-1.6px] text-black transition-opacity duration-200 ease-out hover:opacity-60"
+                  className="menu-row text-[40px] font-semibold capitalize leading-none tracking-[-1.6px] text-black transition-opacity duration-200 ease-out hover:underline"
                 >
                   {item.label}
                 </Link>
@@ -129,7 +129,7 @@ export function MobileMenu({ className = '' }: { className?: string }) {
                 href="mailto:hello@supapaint.com"
                 onClick={() => setOpen(false)}
                 style={row(NAV.length + 1)}
-                className="menu-row flex items-center justify-center rounded-full bg-black p-4 text-body capitalize text-cream transition-opacity duration-200 ease-out hover:opacity-80"
+                className="menu-row flex items-center justify-center rounded-full bg-black p-4 text-body capitalize text-cream transition-opacity duration-200 ease-out hover:underline"
               >
                 Work With Us
               </a>
@@ -137,7 +137,7 @@ export function MobileMenu({ className = '' }: { className?: string }) {
                 href="/careers"
                 onClick={() => setOpen(false)}
                 style={row(NAV.length + 2)}
-                className="menu-row flex items-center justify-center rounded-full bg-black/20 p-4 text-body capitalize text-black transition-opacity duration-200 ease-out hover:opacity-80"
+                className="menu-row flex items-center justify-center rounded-full bg-black/20 p-4 text-body capitalize text-black transition-opacity duration-200 ease-out hover:underline"
               >
                 Explore Careers
               </Link>

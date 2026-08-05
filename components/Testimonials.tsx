@@ -19,7 +19,7 @@ import { useEffect } from 'react'
  *   aktiv    opacity-100
  *   inaktiv  pointer-events-none invisible opacity-0   (Zitate)
  *            invisible opacity-0                       (Avatare)
- *            opacity-30 hover:opacity-60               (Marken-Buttons)
+ *            opacity-30                                (Marken-Buttons)
  */
 
 const STORIES = [
@@ -77,8 +77,8 @@ export function Testimonials() {
 
       buttons.forEach((el, i) => {
         el.setAttribute('aria-current', String(i === current))
-        if (i === current) setClasses(el, ['opacity-100'], ['opacity-30', 'hover:opacity-60'])
-        else setClasses(el, ['opacity-30', 'hover:opacity-60'], ['opacity-100'])
+        if (i === current) setClasses(el, ['opacity-100'], ['opacity-30'])
+        else setClasses(el, ['opacity-30'], ['opacity-100'])
       })
 
       const story = STORIES[current]
