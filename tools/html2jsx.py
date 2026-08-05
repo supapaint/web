@@ -68,6 +68,7 @@ NUMERIC = {'tabindex', 'colspan', 'rowspan', 'maxlength', 'minlength',
 MENU_HITS = [0]   # wie oft der Burger-Button je Seite ersetzt wurde
 LINK_HITS = [0]   # wie viele interne <a> zu next/link wurden
 INTRO_HITS = [0]  # ob das Intro-Overlay aus der Seite entfernt wurde
+LAYOUT_HITS = [0] # Header/Footer, die durch Komponenten ersetzt wurden
 
 # Interne Ziele: absolute Pfade, aber keine protokollrelativen URLs und
 # keine reinen Anker. mailto: und externe Links bleiben <a>.
@@ -156,7 +157,7 @@ def drop_overlay(markup):
     raise ValueError('Intro-Overlay nicht balanciert')
 
 
-def to_jsx(markup):
+def to_jsx(markup, strip_layout=True):
     markup = re.sub(r'<script\b[^>]*>.*?</script>', '', markup, flags=re.S)
     markup = re.sub(r'<!--.*?-->', '', markup, flags=re.S)      # inkl. <!--$--> Marker
     markup = markup.replace('/_next/static/media/', '/media/')
@@ -170,6 +171,19 @@ def to_jsx(markup):
         return f'<style data-stash-{len(styles) - 1}="1"></style>'
 
     markup = re.sub(r'<style\b[^>]*>(.*?)</style>', stash_style, markup, flags=re.S)
+
+    # Header und Footer stehen auf allen Seiten identisch und liegen als
+    # eigene Komponenten vor (tools/extract_layout.py). Sie werden hier
+    # herausgenommen, bevor Links und Menue verarbeitet werden -- das
+    # passiert bei der Komponentenerzeugung.
+    LAYOUT_HITS[0] = 0
+    if strip_layout:
+        markup, n = re.subn(r'<header\b.*?</header>', '<span data-stash-header="1"></span>',
+                            markup, flags=re.S)
+        LAYOUT_HITS[0] = n
+        markup, n = re.subn(r'<footer\b.*?</footer>', '<span data-stash-footer="1"></span>',
+                            markup, flags=re.S)
+        LAYOUT_HITS[0] += n
 
     # Der Burger-Button im Markup ist funktionslos -- das Panel dazu lag in den
     # Chunks. Er wird durch die nachgebaute Client-Komponente ersetzt.
@@ -225,6 +239,8 @@ def to_jsx(markup):
             '<style dangerouslySetInnerHTML={{ __html: %s }} />' % json.dumps(css))
     result = result.replace('<span data-stash-menu="1"></span>',
                             '<MobileMenu className="lg:hidden" />')
+    result = result.replace('<span data-stash-header="1"></span>', '<SiteHeader />')
+    result = result.replace('<span data-stash-footer="1"></span>', '<SiteFooter />')
     return result
 
 
@@ -281,6 +297,7 @@ def main():
         MENU_HITS[0] = 0
         LINK_HITS[0] = 0
         INTRO_HITS[0] = 0
+        LAYOUT_HITS[0] = 0
         jsx = to_jsx(body)
 
         os.makedirs(os.path.dirname(dest), exist_ok=True)
@@ -290,6 +307,10 @@ def main():
                 f.write("import Link from 'next/link'\n")
             if MENU_HITS[0]:
                 f.write("import { MobileMenu } from '@/components/MobileMenu'\n")
+            if '<SiteHeader />' in jsx:
+                f.write("import { SiteHeader } from '@/components/SiteHeader'\n")
+            if '<SiteFooter />' in jsx:
+                f.write("import { SiteFooter } from '@/components/SiteFooter'\n")
             f.write("\n")
             f.write('export const metadata: Metadata = ')
             f.write(json.dumps(md, indent=2, ensure_ascii=False))
@@ -298,7 +319,7 @@ def main():
             f.write('\n    </>\n  )\n}\n')
         print(f"  {src:<14} -> {dest:<24} {len(jsx)//1024:>4} KB JSX, "
               f"{len(md)} Felder, {LINK_HITS[0]:>2} Link, {MENU_HITS[0]}x Menu, "
-              f"{INTRO_HITS[0]}x Intro raus")
+              f"{INTRO_HITS[0]}x Intro, {LAYOUT_HITS[0]}x Layout raus")
 
 
 if __name__ == '__main__':
