@@ -14,3 +14,12 @@
   font-weight: 600;
   font-style: normal;
 }
+
+/* Einziger Hover-Zustand: Unterstreichung. globals.css ist das uebersetzte
+   Tailwind-Ergebnis des alten Builds und kennt keine hover:underline-Regel;
+   dieses Projekt hat keinen Tailwind-Durchlauf. Deshalb hier direkt. */
+a:hover,
+button:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
