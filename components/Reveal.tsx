@@ -72,6 +72,15 @@ export function Reveal() {
       el.style.transition =
         `opacity ${ITEM_DURATION}ms ${ITEM_EASE} ${index * ITEM_STAGGER}ms,` +
         ` transform ${ITEM_DURATION}ms ${ITEM_EASE} ${index * ITEM_STAGGER}ms`
+      // Die direkte Angabe wieder entfernen, sobald das Einblenden durch ist:
+      // sie ist staerker als jede Klasse und wuerde sonst die Hover-Uebergaenge
+      // des Elements dauerhaft auf 700 ms samt Verzoegerung ziehen.
+      const clear = () => {
+        el.style.transition = ''
+        el.removeEventListener('transitionend', clear)
+      }
+      el.addEventListener('transitionend', clear)
+      window.setTimeout(clear, ITEM_DURATION + index * ITEM_STAGGER + 100)
       requestAnimationFrame(() => {
         el.style.opacity = '1'
         el.style.transform = 'none'

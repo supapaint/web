@@ -2,6 +2,19 @@
    Getrennt von globals.css, weil die aus dem Snapshot erzeugt wird und bei
    einer Neugenerierung ueberschrieben wuerde. */
 
+/* Das Markup nutzt 108-mal font-semibold (600). globals.css deklariert nur
+   400, 500 und 700; einen 600er-Schnitt hat Akzidenz-Grotesk Next nicht.
+   Ohne passende Deklaration rechnet der Browser die Fettung selbst
+   (synthetic bold) -- die Schrift wirkt dadurch unscharf. 600 zeigt deshalb
+   auf den echten Bold-Schnitt. */
+@font-face {
+  font-family: akzidenz;
+  src: url(/fonts/AkzidGrtskNext-Bold.woff2) format('woff2');
+  font-display: swap;
+  font-weight: 600;
+  font-style: normal;
+}
+
 /* Das Intro-Overlay (fixed inset-0 z-[104] bg-black) wurde im Original per JS
    weggenommen: die Klasse animate-intro-cover-wipe wurde zur Laufzeit gesetzt.
    Ohne die kompilierten Chunks passiert das nicht mehr und der schwarze Layer
