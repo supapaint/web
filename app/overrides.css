@@ -23,3 +23,91 @@ button:hover {
   text-decoration: underline;
   text-underline-offset: 2px;
 }
+
+/* Kopfleiste nach dem Vorbild der Apple-Developer-Local-Nav (SiteHeader.tsx):
+   halbtransparenter sand-1-Hintergrund mit Blur, Haarlinie unten. Die Werte
+   (52px Hoehe, saturate(180%) blur(20px), Rand rgba(0,0,0,.16)) entsprechen
+   denen von developer.apple.com. */
+.site-nav {
+  position: relative;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.16);
+}
+
+/* Das Milchglas liegt auf einem Pseudo-Element statt auf .site-nav selbst:
+   backdrop-filter macht ein Element zum Containing Block fuer fixed-
+   Nachfahren -- das Mobile-Menue (fixed inset-0) wuerde sonst in der
+   48px-Leiste eingesperrt statt den Viewport zu fuellen. */
+.site-nav::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(253, 253, 252, 0.8);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+}
+
+/* Volle Breite mit dem Seitenabstand des alten Headers (20px, ab lg 32px),
+   damit die Wortmarke buendig mit dem Inhalt der Startseite steht. */
+.site-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 48px;
+  padding-inline: 20px;
+}
+
+.site-nav-wordmark {
+  height: 22px;
+  width: auto;
+}
+
+.site-nav-links {
+  display: none;
+}
+
+.site-nav-links a {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.14px;
+  white-space: nowrap;
+  color: #000;
+}
+
+/* Mobile-Menue beginnt unter der Kopfleiste (48px + 1px Haarlinie);
+   die Leiste selbst bleibt beim Oeffnen unveraendert stehen. */
+.below-nav {
+  top: 49px;
+}
+
+/* Hamburger morpht zum X (wie bei apple.com): die beiden Linien drehen
+   sich um die eigene Mitte und treffen sich in der Icon-Mitte. */
+.menu-icon path {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+
+.menu-icon[data-open='true'] .menu-icon-top {
+  transform: translateY(3px) rotate(45deg);
+}
+
+.menu-icon[data-open='true'] .menu-icon-bottom {
+  transform: translateY(-3px) rotate(-45deg);
+}
+
+@media (min-width: 64rem) {
+  .site-nav-inner {
+    height: 52px;
+    padding-inline: 32px;
+  }
+  .site-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+  .site-nav-menu {
+    display: none;
+  }
+}

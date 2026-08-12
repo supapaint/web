@@ -2,7 +2,6 @@
 
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { Wordmark } from './Wordmark'
 
 /**
  * Mobile-Menue, rekonstruiert aus reference/chunks/mobile-menu.js.
@@ -65,22 +64,35 @@ export function MobileMenu({ className = '' }: { className?: string }) {
     <>
       <button
         type="button"
-        aria-label="Open menu"
+        aria-label={open ? 'Close menu' : 'Open menu'}
         aria-haspopup="dialog"
         aria-expanded={open}
         data-state={state}
-        onClick={() => setOpen(true)}
+        onClick={() => setOpen(!open)}
         className={`inline-flex h-7 w-7 items-center justify-center text-black ${className}`}
       >
-        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" className="h-7 w-7">
-          <path d="M3 6h14M3 10h14M3 14h14" strokeWidth={1.5} strokeLinecap="round" />
+        {/* Zwei duenne Linien wie der Menue-Trigger von apple.com;
+            im offenen Zustand morphen sie zum X (overrides.css). */}
+        <svg
+          width="18"
+          height="18"
+          viewBox="0 0 18 18"
+          fill="none"
+          stroke="currentColor"
+          className="menu-icon"
+          data-open={open}
+        >
+          <path className="menu-icon-top" d="M1 6h16" strokeWidth={1.1} strokeLinecap="round" />
+          <path className="menu-icon-bottom" d="M1 12h16" strokeWidth={1.1} strokeLinecap="round" />
         </svg>
       </button>
 
       {mounted && (
         <>
+          {/* Beide beginnen unterhalb der Kopfleiste (.below-nav): die Leiste
+              mit Logo und Hamburger/X bleibt stehen, nichts wird ersetzt. */}
           <div
-            className="sheet-overlay fixed inset-0 z-40 bg-black/10"
+            className="sheet-overlay below-nav fixed inset-x-0 bottom-0 z-40 bg-black/10"
             data-state={state}
             onClick={() => setOpen(false)}
           />
@@ -89,27 +101,8 @@ export function MobileMenu({ className = '' }: { className?: string }) {
             aria-modal="true"
             aria-label="Menu"
             data-state={state}
-            className="sheet-content fixed inset-0 z-50 flex flex-col bg-sand-1 text-sand-12 outline-none"
+            className="sheet-content below-nav fixed inset-x-0 bottom-0 z-50 flex flex-col bg-sand-1 text-sand-12 outline-none"
           >
-            <div
-              className="menu-row flex items-center justify-between px-5 pt-5"
-              style={row(0)}
-            >
-              <Link href="/" aria-label="supapaint home" onClick={() => setOpen(false)}>
-                <Wordmark className="h-[26px] w-[107.28px] text-black" />
-              </Link>
-              <button
-                type="button"
-                aria-label="Close menu"
-                onClick={() => setOpen(false)}
-                className="inline-flex h-7 w-7 items-center justify-center text-black"
-              >
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" className="h-7 w-7">
-                  <path d="M5 5l10 10M15 5L5 15" strokeWidth={1.5} strokeLinecap="round" />
-                </svg>
-              </button>
-            </div>
-
             <nav className="flex flex-1 flex-col gap-3 px-5 pt-12">
               {NAV.map((item, i) => (
                 <Link

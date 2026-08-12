@@ -37,7 +37,7 @@ export default function Home() {
     
     <div className="relative z-10 flex min-h-screen flex-col overflow-x-clip bg-sand-1">
         <div>
-            <div className="fixed inset-x-0 top-0 z-40 bg-sand-1 transition-transform duration-300">
+            <div className="fixed inset-x-0 top-0 z-40 transition-transform duration-300">
                 <SiteHeader />
             </div>
         </div>
